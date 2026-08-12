@@ -1,0 +1,6 @@
+Time=0   T=0 Q=x
+Time=10  T=1 Q=x
+Time=15  T=1 Q=x
+Time=30  T=0 Q=x
+Time=50  T=1 Q=x
+Time=70  T=0 Q=x
